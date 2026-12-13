@@ -1,0 +1,31 @@
+repeat,fold,model,n_rules,mean_len,active_rules,coverage
+0,0,Fuzzy (Mamdani/Sugeno),20,2.65,4.057722308892355,1.0
+0,0,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,0,Random Forest (seluruh pohon),11066,5.862047974787332,200.0,1.0
+0,1,Fuzzy (Mamdani/Sugeno),20,2.65,4.212168486739469,1.0
+0,1,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,1,Random Forest (seluruh pohon),11075,5.864224997905747,200.0,1.0
+0,2,Fuzzy (Mamdani/Sugeno),20,2.65,4.15600624024961,0.9984399375975039
+0,2,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,2,Random Forest (seluruh pohon),11056,5.863069943499575,200.0,1.0
+0,3,Fuzzy (Mamdani/Sugeno),20,2.65,4.127725856697819,0.9984423676012462
+0,3,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,3,Random Forest (seluruh pohon),11158,5.870358415010264,200.0,1.0
+0,4,Fuzzy (Mamdani/Sugeno),20,2.65,4.112324492979719,0.9984399375975039
+0,4,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,4,Random Forest (seluruh pohon),11188,5.871656456579363,200.0,1.0
+0,5,Fuzzy (Mamdani/Sugeno),20,2.65,4.074882995319813,0.9984399375975039
+0,5,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,5,Random Forest (seluruh pohon),11090,5.864446447061148,200.0,1.0
+0,6,Fuzzy (Mamdani/Sugeno),20,2.65,4.084243369734789,1.0
+0,6,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,6,Random Forest (seluruh pohon),11117,5.866002094916391,200.0,1.0
+0,7,Fuzzy (Mamdani/Sugeno),20,2.65,4.0374414976599065,1.0
+0,7,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,7,Random Forest (seluruh pohon),11070,5.864019306470275,200.0,1.0
+0,8,Fuzzy (Mamdani/Sugeno),20,2.65,4.196567862714509,1.0
+0,8,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,8,Random Forest (seluruh pohon),11142,5.866347867116312,200.0,1.0
+0,9,Fuzzy (Mamdani/Sugeno),20,2.65,4.015625,1.0
+0,9,Pohon dangkal (depth 3),8,3.0,1.0,1.0
+0,9,Random Forest (seluruh pohon),11117,5.864483437067797,200.0,1.0

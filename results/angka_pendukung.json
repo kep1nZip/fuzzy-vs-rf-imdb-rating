@@ -1,0 +1,156 @@
+{
+ "n_baris_mentah": 6746,
+ "n_baris": 6410,
+ "n_judul_unik": 6263,
+ "n_judul_ganda": 146,
+ "n_baris_judul_ganda": 293,
+ "n_baris_serial": 174,
+ "rating_mean": 6.234102964118565,
+ "rating_sd": 1.0749669403882651,
+ "rating_min": 1.2,
+ "rating_max": 9.4,
+ "spearman_atribut_vs_rating": {
+  "imdbNumRatings": 0.3786076699095559,
+  "totalHoursWatched": 0.03616946483758496,
+  "directorCount": 0.0016306509508225318,
+  "castCount": 0.1814893059806464,
+  "writerCount": -0.005288212268170273
+ },
+ "n_latih_mean": 5769.0,
+ "n_uji_mean": 641.0,
+ "n_evaluasi_per_model": 50,
+ "rf_hiperparameter": {
+  "depth=6, leaf=5": 50
+ },
+ "aturan_memakai_atribut": {
+  "ratings": 15,
+  "hours": 16,
+  "director": 5,
+  "cast": 10,
+  "writer": 7
+ },
+ "prediksi_pengulangan_pertama": {
+  "Pohon dangkal (depth 3)": {
+   "rata_galat_pred_minus_aktual": 0.0009620565580812133,
+   "sd_prediksi": 0.47499650075090677,
+   "MAE": 0.7507518285043826
+  },
+  "Mamdani (awal)": {
+   "rata_galat_pred_minus_aktual": -0.33711226198531086,
+   "sd_prediksi": 1.8507710439999214,
+   "MAE": 1.6283224935635656
+  },
+  "Mamdani (terkalibrasi)": {
+   "rata_galat_pred_minus_aktual": -0.05897273989768184,
+   "sd_prediksi": 0.7040630058848566,
+   "MAE": 0.8987102644580995
+  },
+  "Sugeno (awal)": {
+   "rata_galat_pred_minus_aktual": -0.1448550106870102,
+   "sd_prediksi": 1.7219802293303472,
+   "MAE": 1.5217772919742585
+  },
+  "Sugeno (terkalibrasi)": {
+   "rata_galat_pred_minus_aktual": -0.024808139252893664,
+   "sd_prediksi": 0.3985153155611507,
+   "MAE": 0.8141641944524592
+  },
+  "Random Forest": {
+   "rata_galat_pred_minus_aktual": -0.0009299151904316935,
+   "sd_prediksi": 0.505958705106101,
+   "MAE": 0.7302682563143953
+  }
+ },
+ "sd_rating": 1.0749669403882651,
+ "frekuensi_aturan_aktif_pengulangan_pertama": {
+  "R01": 0.32542901716068645,
+  "R02": 0.13884555382215288,
+  "R03": 0.5597503900156007,
+  "R04": 0.3906396255850234,
+  "R05": 0.32589703588143526,
+  "R06": 0.3170046801872075,
+  "R07": 0.1549141965678627,
+  "R08": 0.0034321372854914196,
+  "R09": 0.08502340093603744,
+  "R10": 0.00218408736349454,
+  "R11": 0.23291731669266771,
+  "R12": 0.15647425897035883,
+  "R13": 0.3847113884555382,
+  "R14": 0.1280811232449298,
+  "R15": 0.22917316692667708,
+  "R16": 0.10265210608424337,
+  "R17": 0.18705148205928238,
+  "R18": 0.022308892355694228,
+  "R19": 0.19001560062402495,
+  "R20": 0.17098283931357255
+ },
+ "aturan_aktif_per_sampel_pengulangan_pertama": 4.1074882995319815,
+ "kalibrasi_berurutan_50_lipatan": {
+  "buruksekali": {
+   "mean": 5.115244276168293,
+   "sd": 0.015745446386982193
+  },
+  "buruk": {
+   "mean": 6.189780329218707,
+   "sd": 0.0033524221870902073
+  },
+  "cukup": {
+   "mean": 6.190780329218743,
+   "sd": 0.003352422187099636
+  },
+  "bagus": {
+   "mean": 6.191780329219139,
+   "sd": 0.003352422187209266
+  },
+  "sangatbagus": {
+   "mean": 7.153713127279514,
+   "sd": 0.010742178549847867
+  }
+ },
+ "kalibrasi_berurutan_pengulangan_pertama": {
+  "buruksekali": 5.11245721164898,
+  "buruk": 6.1893835003482085,
+  "cukup": 6.1903835003482355,
+  "bagus": 6.191383500348544,
+  "sangatbagus": 7.153167677115988
+ },
+ "kalibrasi_tanpa_urutan_pengulangan_pertama": {
+  "buruksekali": 5.062815507103989,
+  "buruk": 6.360164464078467,
+  "cukup": 6.075975643435009,
+  "bagus": 6.13639573225706,
+  "sangatbagus": 7.169216615243011
+ },
+ "kalibrasi_tanpa_urutan_sd_antarlipatan": {
+  "buruksekali": 0.013346397506731524,
+  "buruk": 0.01359851129059002,
+  "cukup": 0.013241593799625717,
+  "bagus": 0.00966161330892173,
+  "sangatbagus": 0.010718110783560214
+ },
+ "kalibrasi_tanpa_urutan_urutan_terlanggar_di_lipatan": 10,
+ "keunggulan_RF_atas_baseline_MAE": 0.10684269907254651,
+ "tertinggal_dari_RF": {
+  "Pohon dangkal (depth 3)": {
+   "selisih_MAE": 0.019807345559007983,
+   "persen": 2.7133572696295496,
+   "porsi_keunggulan_RF_ditangkap_persen": 81.46120817711771
+  },
+  "Sugeno (terkalibrasi)": {
+   "selisih_MAE": 0.08429541242996907,
+   "persen": 11.547411511143089,
+   "porsi_keunggulan_RF_ditangkap_persen": 21.103254446303122
+  },
+  "Mamdani (terkalibrasi)": {
+   "selisih_MAE": 0.1689357350684757,
+   "persen": 23.142071383704256,
+   "porsi_keunggulan_RF_ditangkap_persen": -58.116311675885164
+  }
+ },
+ "jumlah_perbandingan_holm": 13,
+ "p_t_terkoreksi_holm_maks": 8.785891916966116e-06,
+ "p_wilcoxon_holm_maks": 2.3092638912203256e-14,
+ "tanpa_aturan_aktif_fraksi": 0.0006239279127239856,
+ "sensitivitas_selisih_MAE_maks_abs": 0.0045560208806461056,
+ "sensitivitas_urutan_model_sama": true
+}

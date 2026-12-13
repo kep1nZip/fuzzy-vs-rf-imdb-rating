@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Kesesuaian penjelasan terhadap SHAP pada Random Forest (rata-rata antar lipatan). Kemiripan besaran = 1 $-$ jarak variasi total antar porsi kepentingan; 1 berarti identik. Dua baris terakhir adalah acuan.}
+\label{tab:kesesuaian}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Metode} & \textbf{Spearman $\rho$} & \textbf{Kemiripan besaran} & \textbf{Cosine}\\
+\midrule
+Oklusi (RF) & 0.99 & 0.97 & 1.00\\
+Oklusi (Sugeno terkalibrasi) & 0.88 & 0.68 & 0.83\\
+Oklusi (Mamdani terkalibrasi) & 0.88 & 0.69 & 0.83\\
+Pemakaian aturan (fuzzy) & 0.89 & 0.70 & 0.88\\
+Acuan: vektor seragam & -- & 0.49 & 0.63\\
+Acuan: SHAP antar lipatan & 0.99 & 0.98 & 1.00\\
+\bottomrule
+\end{tabular}
+\end{table}

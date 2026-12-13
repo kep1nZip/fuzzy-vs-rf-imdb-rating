@@ -1,0 +1,251 @@
+repeat,fold,method,feature,value
+0,0,SHAP (RF),imdbNumRatings,0.36756036487138927
+0,0,SHAP (RF),totalHoursWatched,0.13049039286042005
+0,0,SHAP (RF),directorCount,0.0017616297623595652
+0,0,SHAP (RF),castCount,0.023499591679996944
+0,0,SHAP (RF),writerCount,0.021583082632658027
+0,0,Oklusi (RF),imdbNumRatings,0.4079022865925155
+0,0,Oklusi (RF),totalHoursWatched,0.14797968509687914
+0,0,Oklusi (RF),directorCount,0.0013295170302168066
+0,0,Oklusi (RF),castCount,0.04183957637457889
+0,0,Oklusi (RF),writerCount,0.020753124107748638
+0,0,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.21222929311782462
+0,0,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.14789650231953422
+0,0,Oklusi (Sugeno terkalibrasi),directorCount,0.003732408918498776
+0,0,Oklusi (Sugeno terkalibrasi),castCount,0.17517399028487007
+0,0,Oklusi (Sugeno terkalibrasi),writerCount,0.053578429853103716
+0,0,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.38912878732717704
+0,0,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.268937517449091
+0,0,Oklusi (Mamdani terkalibrasi),directorCount,0.0075303352676143204
+0,0,Oklusi (Mamdani terkalibrasi),castCount,0.3198226450382926
+0,0,Oklusi (Mamdani terkalibrasi),writerCount,0.08286511225252925
+0,0,Pemakaian aturan (fuzzy),imdbNumRatings,0.8549156006628229
+0,0,Pemakaian aturan (fuzzy),totalHoursWatched,0.9145566791176435
+0,0,Pemakaian aturan (fuzzy),directorCount,0.08728487064726563
+0,0,Pemakaian aturan (fuzzy),castCount,0.3292888320297978
+0,0,Pemakaian aturan (fuzzy),writerCount,0.1513519751556364
+0,1,SHAP (RF),imdbNumRatings,0.3446081107560402
+0,1,SHAP (RF),totalHoursWatched,0.12257736801250438
+0,1,SHAP (RF),directorCount,0.0021245952062946185
+0,1,SHAP (RF),castCount,0.027498345087785873
+0,1,SHAP (RF),writerCount,0.0175714769484878
+0,1,Oklusi (RF),imdbNumRatings,0.3938654596835248
+0,1,Oklusi (RF),totalHoursWatched,0.13387812541766714
+0,1,Oklusi (RF),directorCount,0.002335802972530266
+0,1,Oklusi (RF),castCount,0.04692599475077481
+0,1,Oklusi (RF),writerCount,0.016567604373996257
+0,1,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.22062962114541226
+0,1,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.1548318676873765
+0,1,Oklusi (Sugeno terkalibrasi),directorCount,0.003520083159043528
+0,1,Oklusi (Sugeno terkalibrasi),castCount,0.16860063070466672
+0,1,Oklusi (Sugeno terkalibrasi),writerCount,0.05118382638612351
+0,1,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.4177534003286535
+0,1,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.27587290392766034
+0,1,Oklusi (Mamdani terkalibrasi),directorCount,0.004713015775446312
+0,1,Oklusi (Mamdani terkalibrasi),castCount,0.30782571504606193
+0,1,Oklusi (Mamdani terkalibrasi),writerCount,0.07283707876022837
+0,1,Pemakaian aturan (fuzzy),imdbNumRatings,0.8731692728180517
+0,1,Pemakaian aturan (fuzzy),totalHoursWatched,0.9166800068159355
+0,1,Pemakaian aturan (fuzzy),directorCount,0.08679480461173868
+0,1,Pemakaian aturan (fuzzy),castCount,0.31964237082164965
+0,1,Pemakaian aturan (fuzzy),writerCount,0.15043042205477336
+0,2,SHAP (RF),imdbNumRatings,0.3543033956001314
+0,2,SHAP (RF),totalHoursWatched,0.11510525894643563
+0,2,SHAP (RF),directorCount,0.0020918112428666537
+0,2,SHAP (RF),castCount,0.024440910995448338
+0,2,SHAP (RF),writerCount,0.020517764420158634
+0,2,Oklusi (RF),imdbNumRatings,0.3970101526133138
+0,2,Oklusi (RF),totalHoursWatched,0.13096841703239853
+0,2,Oklusi (RF),directorCount,0.0022043785209425945
+0,2,Oklusi (RF),castCount,0.0458108130261167
+0,2,Oklusi (RF),writerCount,0.019111749089257637
+0,2,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.22869488822870518
+0,2,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.16245721384111547
+0,2,Oklusi (Sugeno terkalibrasi),directorCount,0.005367405237871711
+0,2,Oklusi (Sugeno terkalibrasi),castCount,0.19208554746901987
+0,2,Oklusi (Sugeno terkalibrasi),writerCount,0.06360727991009084
+0,2,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.41115839225995515
+0,2,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.27139857093061814
+0,2,Oklusi (Mamdani terkalibrasi),directorCount,0.008853751981345132
+0,2,Oklusi (Mamdani terkalibrasi),castCount,0.3565223054806474
+0,2,Oklusi (Mamdani terkalibrasi),writerCount,0.09672517960709619
+0,2,Pemakaian aturan (fuzzy),imdbNumRatings,0.8633493184872922
+0,2,Pemakaian aturan (fuzzy),totalHoursWatched,0.9007947185985165
+0,2,Pemakaian aturan (fuzzy),directorCount,0.10182072059822214
+0,2,Pemakaian aturan (fuzzy),castCount,0.3341907470599338
+0,2,Pemakaian aturan (fuzzy),writerCount,0.15618894849355777
+0,3,SHAP (RF),imdbNumRatings,0.3606734467058779
+0,3,SHAP (RF),totalHoursWatched,0.1225677169859355
+0,3,SHAP (RF),directorCount,0.0013972807579029512
+0,3,SHAP (RF),castCount,0.030830084605825932
+0,3,SHAP (RF),writerCount,0.01959312309147694
+0,3,Oklusi (RF),imdbNumRatings,0.40816212687496656
+0,3,Oklusi (RF),totalHoursWatched,0.13509718540694515
+0,3,Oklusi (RF),directorCount,0.0011592448514323715
+0,3,Oklusi (RF),castCount,0.05268101697418637
+0,3,Oklusi (RF),writerCount,0.01957134758878749
+0,3,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.20601749089949611
+0,3,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.1455122324908616
+0,3,Oklusi (Sugeno terkalibrasi),directorCount,0.002631192044247569
+0,3,Oklusi (Sugeno terkalibrasi),castCount,0.17370124727600772
+0,3,Oklusi (Sugeno terkalibrasi),writerCount,0.053127703014442
+0,3,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.3936472805189906
+0,3,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.2594020302529059
+0,3,Oklusi (Mamdani terkalibrasi),directorCount,0.008469848928009924
+0,3,Oklusi (Mamdani terkalibrasi),castCount,0.3363422101007185
+0,3,Oklusi (Mamdani terkalibrasi),writerCount,0.0854777019763781
+0,3,Pemakaian aturan (fuzzy),imdbNumRatings,0.871413088916812
+0,3,Pemakaian aturan (fuzzy),totalHoursWatched,0.9118481147469782
+0,3,Pemakaian aturan (fuzzy),directorCount,0.08990767063311857
+0,3,Pemakaian aturan (fuzzy),castCount,0.311128320345827
+0,3,Pemakaian aturan (fuzzy),writerCount,0.14285994895063633
+0,4,SHAP (RF),imdbNumRatings,0.3267268944040486
+0,4,SHAP (RF),totalHoursWatched,0.1300599802202871
+0,4,SHAP (RF),directorCount,0.0017731354947692938
+0,4,SHAP (RF),castCount,0.025461955691132736
+0,4,SHAP (RF),writerCount,0.023825654258628395
+0,4,Oklusi (RF),imdbNumRatings,0.36645814464564325
+0,4,Oklusi (RF),totalHoursWatched,0.1530609967257938
+0,4,Oklusi (RF),directorCount,0.0016145847479983782
+0,4,Oklusi (RF),castCount,0.05252592518391588
+0,4,Oklusi (RF),writerCount,0.02332734512551298
+0,4,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.21699797284441996
+0,4,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.1519071313399055
+0,4,Oklusi (Sugeno terkalibrasi),directorCount,0.003651010205749012
+0,4,Oklusi (Sugeno terkalibrasi),castCount,0.19265630085186894
+0,4,Oklusi (Sugeno terkalibrasi),writerCount,0.051342474976423996
+0,4,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.4139686427915527
+0,4,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.2761370900020907
+0,4,Oklusi (Mamdani terkalibrasi),directorCount,0.00851726796649256
+0,4,Oklusi (Mamdani terkalibrasi),castCount,0.3635591186768105
+0,4,Oklusi (Mamdani terkalibrasi),writerCount,0.07337231206254159
+0,4,Pemakaian aturan (fuzzy),imdbNumRatings,0.8603850586165684
+0,4,Pemakaian aturan (fuzzy),totalHoursWatched,0.9046620308937836
+0,4,Pemakaian aturan (fuzzy),directorCount,0.10001160600556565
+0,4,Pemakaian aturan (fuzzy),castCount,0.3391273841701354
+0,4,Pemakaian aturan (fuzzy),writerCount,0.15031564261249972
+0,5,SHAP (RF),imdbNumRatings,0.3728464350403178
+0,5,SHAP (RF),totalHoursWatched,0.12652823905623517
+0,5,SHAP (RF),directorCount,0.001705103414194928
+0,5,SHAP (RF),castCount,0.029633361692572035
+0,5,SHAP (RF),writerCount,0.017660245102892238
+0,5,Oklusi (RF),imdbNumRatings,0.413261148569017
+0,5,Oklusi (RF),totalHoursWatched,0.1356716860476278
+0,5,Oklusi (RF),directorCount,0.0020446199233673554
+0,5,Oklusi (RF),castCount,0.051128794262972864
+0,5,Oklusi (RF),writerCount,0.017485502294428606
+0,5,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.22398249810244938
+0,5,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.15245972064519908
+0,5,Oklusi (Sugeno terkalibrasi),directorCount,0.006561689612365909
+0,5,Oklusi (Sugeno terkalibrasi),castCount,0.19110491166076515
+0,5,Oklusi (Sugeno terkalibrasi),writerCount,0.05091799484423539
+0,5,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.4070624776929468
+0,5,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.2742499785766238
+0,5,Oklusi (Mamdani terkalibrasi),directorCount,0.009701721459832014
+0,5,Oklusi (Mamdani terkalibrasi),castCount,0.3522596663861312
+0,5,Oklusi (Mamdani terkalibrasi),writerCount,0.05973055475623131
+0,5,Pemakaian aturan (fuzzy),imdbNumRatings,0.871738796681589
+0,5,Pemakaian aturan (fuzzy),totalHoursWatched,0.9076012708911684
+0,5,Pemakaian aturan (fuzzy),directorCount,0.09489707326983447
+0,5,Pemakaian aturan (fuzzy),castCount,0.33902251880357837
+0,5,Pemakaian aturan (fuzzy),writerCount,0.1435629987919615
+0,6,SHAP (RF),imdbNumRatings,0.35529007728276457
+0,6,SHAP (RF),totalHoursWatched,0.13760829956694962
+0,6,SHAP (RF),directorCount,0.0007505835311152985
+0,6,SHAP (RF),castCount,0.023684222053271226
+0,6,SHAP (RF),writerCount,0.02238162713000805
+0,6,Oklusi (RF),imdbNumRatings,0.39448151640566326
+0,6,Oklusi (RF),totalHoursWatched,0.14620340070920965
+0,6,Oklusi (RF),directorCount,0.0009032897711066013
+0,6,Oklusi (RF),castCount,0.046129697910656464
+0,6,Oklusi (RF),writerCount,0.023530015694244323
+0,6,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.2082645507566084
+0,6,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.13960667067269125
+0,6,Oklusi (Sugeno terkalibrasi),directorCount,0.0032877173494424566
+0,6,Oklusi (Sugeno terkalibrasi),castCount,0.17467705943608094
+0,6,Oklusi (Sugeno terkalibrasi),writerCount,0.05485538652425882
+0,6,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.39122253947123076
+0,6,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.26431272055361676
+0,6,Oklusi (Mamdani terkalibrasi),directorCount,0.004152580076746472
+0,6,Oklusi (Mamdani terkalibrasi),castCount,0.3342813971154802
+0,6,Oklusi (Mamdani terkalibrasi),writerCount,0.08874997398784328
+0,6,Pemakaian aturan (fuzzy),imdbNumRatings,0.8649066008977196
+0,6,Pemakaian aturan (fuzzy),totalHoursWatched,0.911043904270641
+0,6,Pemakaian aturan (fuzzy),directorCount,0.0921681204655181
+0,6,Pemakaian aturan (fuzzy),castCount,0.32959330845374235
+0,6,Pemakaian aturan (fuzzy),writerCount,0.154828997344687
+0,7,SHAP (RF),imdbNumRatings,0.3534518580607611
+0,7,SHAP (RF),totalHoursWatched,0.13316507102470307
+0,7,SHAP (RF),directorCount,0.0019637059813882654
+0,7,SHAP (RF),castCount,0.025315918937395154
+0,7,SHAP (RF),writerCount,0.017491268608289964
+0,7,Oklusi (RF),imdbNumRatings,0.39617360101392246
+0,7,Oklusi (RF),totalHoursWatched,0.1437364527665018
+0,7,Oklusi (RF),directorCount,0.0025249715438622716
+0,7,Oklusi (RF),castCount,0.04955993199655213
+0,7,Oklusi (RF),writerCount,0.018865113702102244
+0,7,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.20967346663549427
+0,7,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.1459524815322916
+0,7,Oklusi (Sugeno terkalibrasi),directorCount,0.00341425680944363
+0,7,Oklusi (Sugeno terkalibrasi),castCount,0.1782132749251117
+0,7,Oklusi (Sugeno terkalibrasi),writerCount,0.05716704162626732
+0,7,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.37373465286097524
+0,7,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.24922587204848837
+0,7,Oklusi (Mamdani terkalibrasi),directorCount,0.011749928219449481
+0,7,Oklusi (Mamdani terkalibrasi),castCount,0.3335437278048022
+0,7,Oklusi (Mamdani terkalibrasi),writerCount,0.08658802580764907
+0,7,Pemakaian aturan (fuzzy),imdbNumRatings,0.8641817662531078
+0,7,Pemakaian aturan (fuzzy),totalHoursWatched,0.9052674800271187
+0,7,Pemakaian aturan (fuzzy),directorCount,0.0988568683305046
+0,7,Pemakaian aturan (fuzzy),castCount,0.3221945068454959
+0,7,Pemakaian aturan (fuzzy),writerCount,0.13937066577598803
+0,8,SHAP (RF),imdbNumRatings,0.36345715752677055
+0,8,SHAP (RF),totalHoursWatched,0.11769826681324144
+0,8,SHAP (RF),directorCount,0.0011854484579061617
+0,8,SHAP (RF),castCount,0.022975640278425406
+0,8,SHAP (RF),writerCount,0.023423157776788887
+0,8,Oklusi (RF),imdbNumRatings,0.39217866095739895
+0,8,Oklusi (RF),totalHoursWatched,0.1257991462301389
+0,8,Oklusi (RF),directorCount,0.0010392518688180955
+0,8,Oklusi (RF),castCount,0.0437282537323528
+0,8,Oklusi (RF),writerCount,0.02289774162101902
+0,8,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.24086067128732916
+0,8,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.16643627523089405
+0,8,Oklusi (Sugeno terkalibrasi),directorCount,0.0034350492498234617
+0,8,Oklusi (Sugeno terkalibrasi),castCount,0.18688913313952024
+0,8,Oklusi (Sugeno terkalibrasi),writerCount,0.0578351481761427
+0,8,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.44799334753123676
+0,8,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.2976371828000334
+0,8,Oklusi (Mamdani terkalibrasi),directorCount,0.004801261909751116
+0,8,Oklusi (Mamdani terkalibrasi),castCount,0.3494141971587454
+0,8,Oklusi (Mamdani terkalibrasi),writerCount,0.08292349799388968
+0,8,Pemakaian aturan (fuzzy),imdbNumRatings,0.8633210153547181
+0,8,Pemakaian aturan (fuzzy),totalHoursWatched,0.9066889702138748
+0,8,Pemakaian aturan (fuzzy),directorCount,0.09431301109856033
+0,8,Pemakaian aturan (fuzzy),castCount,0.34049998394526537
+0,8,Pemakaian aturan (fuzzy),writerCount,0.1474628015674559
+0,9,SHAP (RF),imdbNumRatings,0.3551078282819484
+0,9,SHAP (RF),totalHoursWatched,0.1310998631741809
+0,9,SHAP (RF),directorCount,0.0017528829764355933
+0,9,SHAP (RF),castCount,0.023936254838146882
+0,9,SHAP (RF),writerCount,0.02142953622008221
+0,9,Oklusi (RF),imdbNumRatings,0.395824385182713
+0,9,Oklusi (RF),totalHoursWatched,0.13294816070609208
+0,9,Oklusi (RF),directorCount,0.002043779492437681
+0,9,Oklusi (RF),castCount,0.04092085712095286
+0,9,Oklusi (RF),writerCount,0.019348255487895934
+0,9,Oklusi (Sugeno terkalibrasi),imdbNumRatings,0.22327705368744452
+0,9,Oklusi (Sugeno terkalibrasi),totalHoursWatched,0.14848940661042268
+0,9,Oklusi (Sugeno terkalibrasi),directorCount,0.005176077536714755
+0,9,Oklusi (Sugeno terkalibrasi),castCount,0.18377002507132112
+0,9,Oklusi (Sugeno terkalibrasi),writerCount,0.05327151385602491
+0,9,Oklusi (Mamdani terkalibrasi),imdbNumRatings,0.39883069579611685
+0,9,Oklusi (Mamdani terkalibrasi),totalHoursWatched,0.26554747280776186
+0,9,Oklusi (Mamdani terkalibrasi),directorCount,0.01248726001093044
+0,9,Oklusi (Mamdani terkalibrasi),castCount,0.3234022161431905
+0,9,Oklusi (Mamdani terkalibrasi),writerCount,0.0779798098773044
+0,9,Pemakaian aturan (fuzzy),imdbNumRatings,0.8706250253625409
+0,9,Pemakaian aturan (fuzzy),totalHoursWatched,0.9131855827389147
+0,9,Pemakaian aturan (fuzzy),directorCount,0.08925724004292475
+0,9,Pemakaian aturan (fuzzy),castCount,0.3246276684530963
+0,9,Pemakaian aturan (fuzzy),writerCount,0.14581470299570506
