@@ -11,6 +11,19 @@ Repositori ini memuat protokol perbandingan yang adil antara sistem inferensi fu
 - **Protokol:** validasi silang 10-lipatan diulang 5 kali (50 evaluasi per model) pada lipatan yang identik untuk semua model, dibagi per judul (`imdbLink`) dan berstrata menurut interval rating. Semua parameter yang dipelajari (persentil fungsi keanggotaan, kalibrasi, hiperparameter) dihitung hanya dari data latih tiap lipatan.
 - **Data:** 6.746 baris mentah, 6.410 baris setelah praproses, 6.263 judul IMDb unik.
 
+## Ringkasan Visual
+
+Beberapa visualisasi utama dari keluaran eksperimen (`results/figures/`):
+
+### 1. Rating Aktual vs. Prediksi Luar-Lipatan
+![Rating Aktual vs Prediksi](results/figures/aktual_vs_prediksi.png)
+
+### 2. Kompromi Akurasi (Galat) vs. Kompleksitas Aturan
+![Galat vs Jumlah Aturan](results/figures/galat_vs_aturan.png)
+
+### 3. Porsi Kepentingan Atribut dan Kesesuaian terhadap SHAP
+![Kepentingan Atribut](results/figures/kepentingan_atribut_paper.png)
+
 ## Struktur
 
 ```
@@ -79,8 +92,8 @@ Menjalankan dengan `N_REPEATS` atau `K_FOLDS` selain default akan menghasilkan a
 | `hiperparameter_rf.csv` | hiperparameter RF terpilih per lipatan | Bagian 4.1 |
 | `metrik_per_lipatan.csv` | metrik tiap lipatan dan model | dasar Tabel 1-2 |
 | `angka_pendukung.json` | angka lain yang dikutip di teks (statistik data, korelasi, sensitivitas, dll.) | teks |
-| `figures/aktual_vs_prediksi.pdf` | rating aktual vs prediksi luar-lipatan | Gambar 1 |
-| `figures/kepentingan_atribut.pdf` | porsi kepentingan dan selisih terhadap SHAP | Gambar 2 |
+| `figures/aktual_vs_prediksi.pdf` (`.png`) | rating aktual vs prediksi luar-lipatan | Gambar 1 |
+| `figures/kepentingan_atribut.pdf`, `kepentingan_atribut_paper.png` | porsi kepentingan dan selisih terhadap SHAP | Gambar 2 |
 | `figures/eda_*.png`, `fungsi_keanggotaan.png`, `galat_*.png`, `kalibrasi_konstanta.png` | gambar pendukung | tidak dimuat di naskah |
 
 Angka di `results/` yang dibagikan di repositori adalah keluaran dari satu kali jalan dengan konfigurasi default dan `SEED=42`.
@@ -105,7 +118,7 @@ Naskah belum terbit. Sementara itu, silakan merujuk ke repositori ini:
   title  = {Akurasi dan Interpretabilitas Prediksi Rating IMDb: Sistem Inferensi Fuzzy versus Random Forest},
   year   = {2026},
   note   = {Kode dan hasil eksperimen},
-  url    = {https://github.com/<akun>/fuzzy-vs-rf-imdb-rating}
+  url    = {https://github.com/kep1nZip/fuzzy-vs-rf-imdb-rating}
 }
 ```
 
