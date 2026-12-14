@@ -44,7 +44,7 @@ Basis aturan fuzzy (20 aturan JIKA-MAKA), definisi fungsi keanggotaan, dan kalib
 Kebutuhan: Python 3.10 atau lebih baru. Hasil di naskah dijalankan dengan Python 3.13.
 
 ```bash
-git clone https://github.com/<akun>/fuzzy-vs-rf-imdb-rating.git
+git clone https://github.com/kep1nZip/fuzzy-vs-rf-imdb-rating.git
 cd fuzzy-vs-rf-imdb-rating
 pip install -r requirements.txt
 jupyter notebook notebook_eksperimen.ipynb
